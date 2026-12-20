@@ -1,0 +1,6 @@
+{
+  "name": "AURA 3D - Glossy Cyber Visuals",
+  "description": "A glossy 3D landing page featuring fluid scroll animations, interactive specular lighting, real-time 3D wireframe face visualizer, and custom video integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
